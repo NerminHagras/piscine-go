@@ -1,2 +1,4 @@
 # piscine-go
-it is the first time to create repository
+$bash hello.sh
+Hello NHAGRAS!
+$
